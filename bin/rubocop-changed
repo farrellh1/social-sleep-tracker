@@ -1,0 +1,3 @@
+#!/bin/bash
+# Run RuboCop on changed files only
+bundle exec rubocop $(git diff --name-only --diff-filter=AM | grep -E '\.(rb)$')
